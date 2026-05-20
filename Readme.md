@@ -11,6 +11,11 @@ La aplicación permite:
 - Visualizar contador de tareas
 
 ---
+# Video explicativo
+
+https://drive.google.com/file/d/1rq6LBKyyPNMiwPv0xbriJzLFS5ItjXeZ/view?usp=sharing
+
+---
 
 # Tecnologías utilizadas
 
@@ -22,18 +27,6 @@ La aplicación permite:
 ## Backend
 - Node.js
 - Express
-
----
-
-# Estructura del proyecto
-
-```txt
-task-manager/
-│
-├── backend/
-│
-└── frontend/
-```
 
 ---
 
@@ -113,32 +106,6 @@ http://localhost:5173
 
 ---
 
-# API REST
-
-La aplicación utiliza una API REST para la comunicación entre frontend y backend.
-
-## Endpoints
-
-### Obtener tareas
-
-```http
-GET /tasks
-```
-
-### Crear tarea
-
-```http
-POST /tasks
-```
-
-### Eliminar tarea
-
-```http
-DELETE /tasks/:id
-```
-
----
-
 # Funcionalidades implementadas
 
 - CRUD básico de tareas
@@ -158,11 +125,4 @@ Durante el desarrollo del proyecto se utilizaron herramientas de inteligencia ar
 - Generación inicial de código
 - Estructuración del proyecto
 - Corrección de errores
-- Mejora visual
 - Optimización del desarrollo
-
----
-
-# Autor
-
-Proyecto realizado como actividad académica de Desarrollo Rápido Full Stack Asistido por IA.
